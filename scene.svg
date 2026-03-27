@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Sky -->
+  <rect width="400" height="300" fill="#87CEEB"/>
+
+  <!-- Sun -->
+  <circle cx="340" cy="60" r="40" fill="#FFD700"/>
+
+  <!-- Ground -->
+  <rect y="220" width="400" height="80" fill="#4CAF50"/>
+
+  <!-- House body -->
+  <rect x="120" y="140" width="160" height="100" fill="#D2691E"/>
+
+  <!-- Roof -->
+  <polygon points="100,140 200,60 300,140" fill="#8B0000"/>
+
+  <!-- Door -->
+  <rect x="175" y="200" width="50" height="40" fill="#5C3317"/>
+
+  <!-- Window left -->
+  <rect x="130" y="160" width="40" height="35" fill="#ADD8E6"/>
+
+  <!-- Window right -->
+  <rect x="230" y="160" width="40" height="35" fill="#ADD8E6"/>
+
+  <!-- Tree trunk -->
+  <rect x="55" y="190" width="14" height="50" fill="#8B4513"/>
+
+  <!-- Tree canopy -->
+  <circle cx="62" cy="175" r="35" fill="#228B22"/>
+</svg>
