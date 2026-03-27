@@ -1,31 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
-  <!-- Sky -->
-  <rect width="400" height="300" fill="#87CEEB"/>
+  <!-- Night sky -->
+  <rect width="400" height="300" fill="#0A0A2E"/>
 
-  <!-- Sun -->
-  <circle cx="340" cy="60" r="40" fill="#FFD700"/>
+  <!-- Moon -->
+  <circle cx="340" cy="60" r="40" fill="#FFFACD"/>
+  <circle cx="360" cy="45" r="33" fill="#0A0A2E"/>
+
+  <!-- Stars -->
+  <circle cx="30" cy="30" r="2" fill="white"/>
+  <circle cx="80" cy="15" r="2" fill="white"/>
+  <circle cx="150" cy="25" r="2" fill="white"/>
+  <circle cx="220" cy="10" r="2" fill="white"/>
+  <circle cx="270" cy="35" r="2" fill="white"/>
 
   <!-- Ground -->
-  <rect y="220" width="400" height="80" fill="#4CAF50"/>
+  <rect y="220" width="400" height="80" fill="#2D5A27"/>
 
   <!-- House body -->
-  <rect x="120" y="140" width="160" height="100" fill="#D2691E"/>
+  <rect x="120" y="140" width="160" height="100" fill="#5C3A1E"/>
 
   <!-- Roof -->
-  <polygon points="100,140 200,60 300,140" fill="#8B0000"/>
+  <polygon points="100,140 200,60 300,140" fill="#3B0000"/>
 
   <!-- Door -->
-  <rect x="175" y="200" width="50" height="40" fill="#5C3317"/>
+  <rect x="175" y="200" width="50" height="40" fill="#2E1A0E"/>
 
-  <!-- Window left -->
-  <rect x="130" y="160" width="40" height="35" fill="#ADD8E6"/>
+  <!-- Window left (lit up) -->
+  <rect x="130" y="160" width="40" height="35" fill="#FFD700"/>
 
-  <!-- Window right -->
-  <rect x="230" y="160" width="40" height="35" fill="#ADD8E6"/>
+  <!-- Window right (lit up) -->
+  <rect x="230" y="160" width="40" height="35" fill="#FFD700"/>
 
   <!-- Tree trunk -->
-  <rect x="55" y="190" width="14" height="50" fill="#8B4513"/>
+  <rect x="55" y="190" width="14" height="50" fill="#4A2508"/>
 
   <!-- Tree canopy -->
-  <circle cx="62" cy="175" r="35" fill="#228B22"/>
+  <circle cx="62" cy="175" r="35" fill="#1A5C1A"/>
 </svg>
